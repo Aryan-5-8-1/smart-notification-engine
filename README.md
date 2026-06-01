@@ -42,3 +42,9 @@ POST /api/notify
 }
 
 GET /api/notify/:jobId
+
+## Monitoring
+Bull Board dashboard available at:
+http://localhost:3000/admin/queues
+
+![Bull Board Dashboard](assets/bull-board.png)
