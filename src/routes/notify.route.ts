@@ -3,6 +3,7 @@ import { notificationQueue } from '../queues/notificationQueue';
 import { Job} from 'bullmq';
 import { checkRateLimit } from '../services/rateLimiter';
 
+
 const router = Router();
 
 router.post('/notify', async (req: Request, res: Response) => {
@@ -67,5 +68,11 @@ router.get('/:jobId',async(req:Request,res:Response)=>{
   })
 
 })
+
+
+router.post('/NotificationMonitoring',(request,response)=>{
+
+})
+
 
 export default router;
